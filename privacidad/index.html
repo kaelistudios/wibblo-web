@@ -23,6 +23,14 @@
   hr { border:none; border-top:1px solid var(--line); margin:48px 0; }
   a { color:var(--accent); overflow-wrap:anywhere; }
   code { background:var(--card); border-radius:4px; padding:1px 4px; font-size:.92em; overflow-wrap:anywhere; }
+  .foot { border-top:1px solid var(--line); padding:28px 16px 40px; text-align:center; color:var(--muted); font-size:.92rem; }
+  .foot nav { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px 22px; background:none; padding:0; margin:0; }
+  .foot a { color:var(--text); font-weight:700; text-decoration:none; }
+  .foot p { margin:14px 0 0; }
+  .foot .kaeli-link { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:4px 12px 4px 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--muted); font-weight:600; }
+  .kaeli-link img { display:block; height:26px; width:auto; }
+  /* El logo tiene letras azul marino: en tema oscuro va sobre una pastilla clara para que se lea */
+  @media (prefers-color-scheme: dark) { .kaeli-link img { background:#fff; border-radius:8px; padding:3px 6px; box-sizing:content-box; height:22px; } }
 </style>
 </head>
 <body>
@@ -321,6 +329,13 @@
 </section>
 
 </main>
+<footer class="foot">
+  <nav>
+    <a href="../">Wibblo</a>
+    <a class="kaeli-link" href="https://kaeliapps.com/"><span>Una app de</span><img src="https://kaeliapps.com/kaeli_logo_horizontal.png" alt="Kaeli" height="26" onerror="this.replaceWith(document.createTextNode('Kaeli'))"></a>
+  </nav>
+  <p>© Kaeli · Wibblo</p>
+</footer>
 <script>
   // Sin #idioma en la dirección, salta a la sección del idioma del teléfono o del navegador (si no es español).
   (function () {
