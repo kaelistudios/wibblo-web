@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas and New Year games to print · Wibblo</title>
+<meta name="description" content="Family picture bingo, Christmas word search, gift exchange bingo and New Year's games, ready to print with the Wibblo app.">
+<link rel="canonical" href="https://wibblo.kaeliapps.com/christmas/">
+<link rel="icon" href="../icon.png">
+<meta name="theme-color" content="#2563EB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wibblo">
+<meta property="og:title" content="Christmas and New Year games to print">
+<meta property="og:description" content="Family picture bingo, Christmas word search, gift exchange bingo and New Year's games, ready to print with the Wibblo app.">
+<meta property="og:url" content="https://wibblo.kaeliapps.com/christmas/">
+<meta property="og:image" content="https://wibblo.kaeliapps.com/christmas/img/family-bingo.webp">
+<meta property="og:image:alt" content="Family Christmas Bingo made with Wibblo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/Fredoka-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilos.css">
+<style>
+  /* Solo esta página: hojas de temporada, en una fila de 4 en computadora y de 2 en el teléfono. */
+  .xmas .hero { padding-bottom: 8px; }
+  .xmas .gallery { grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 720px) { .xmas .gallery { grid-template-columns: 1fr 1fr; } }
+  .xmas .what { max-width: 640px; margin: 0 auto; text-align: center; }
+</style>
+<script src="../ajustes.js"></script>
+<script>
+  // Teléfono: la tienda que corresponde va primero y resaltada (igual que la página principal).
+  (function () {
+    var h = document.documentElement, ua = navigator.userAgent || '';
+    if (/Android/i.test(ua)) h.className += ' android';
+    else if (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) h.className += ' ios';
+  })();
+</script>
+<script src="../sitio.js" defer></script>
+</head>
+<body class="xmas">
+<a class="skip" href="#main">Wibblo</a>
+<header class="top">
+  <a class="brand" href="../en/"><img src="../icon.png" width="40" height="40" alt=""><span>Wibblo</span></a>
+  <a class="get" href="#download">Download</a>
+</header>
+
+<main id="main">
+  <section class="hero" id="download">
+    <div class="hero-text">
+      <h1>Christmas and New Year games, ready to print</h1>
+      <p class="lead">Family picture bingo, a Christmas word search with its answer key, gift exchange bingo and New Year's games. Pick one, tweak it and print it.</p>
+      <!-- Enlaces de la campaña:
+           App Store → página de producto personalizada «Christmas»: falta el ppid que da App Store Connect al crearla
+           (https://apps.apple.com/app/id6819557562?ppid=<id>). Hasta entonces, la página normal.
+           Google Play → ficha personalizada con &listing=christmas. -->
+      <div class="stores">
+        <a class="store appstore" href="https://apps.apple.com/app/id6819557562"><span class="yours">Your store</span><img src="../badges/app-store-en.svg" width="168" height="56" alt="Download on the App Store"></a>
+        <a class="store play" href="https://play.google.com/store/apps/details?id=com.kaeli.wibblo&amp;listing=christmas"><span class="yours">Your store</span><img src="../badges/google-play-en.png" width="188" height="56" alt="Get it on Google Play"></a>
+        <span class="store play-soon">Coming soon to Google Play</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="blob"></div>
+      <img class="mascot" src="../img/mascota/cheer.webp" width="420" height="420" alt="Wibblo, the app&#x27;s mascot, waving">
+    </div>
+  </section>
+
+  <section class="band alt" id="examples">
+    <h2>Made with Wibblo</h2>
+    <p class="intro">Real worksheets from the app. Tap one to see it larger.</p>
+    <ul class="gallery">
+      <li><a class="sample" href="img/family-bingo.webp" data-title="Family Christmas Bingo">
+        <img src="img/family-bingo-mini.webp" width="480" height="621" alt="Family Christmas Bingo card with pictures" loading="lazy">
+        <span>Family Christmas Bingo</span></a></li>
+      <li><a class="sample" href="img/word-search.webp" data-title="Christmas Word Search">
+        <img src="img/word-search-mini.webp" width="480" height="621" alt="Christmas Word Search" loading="lazy">
+        <span>Christmas Word Search</span></a></li>
+      <li><a class="sample" href="img/gift-exchange-bingo.webp" data-title="Gift Exchange Bingo">
+        <img src="img/gift-exchange-bingo-mini.webp" width="480" height="621" alt="Gift Exchange Bingo card with Christmas trivia" loading="lazy">
+        <span>Gift Exchange Bingo</span></a></li>
+      <li><a class="sample" href="img/new-year-bingo.webp" data-title="New Year's Bingo">
+        <img src="img/new-year-bingo-mini.webp" width="480" height="621" alt="New Year's Bingo card with pictures" loading="lazy">
+        <span>New Year's Bingo</span></a></li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <p class="what">Wibblo is an app for making printable activities: bingo, word searches, crosswords and more, with your own words or ready-made content, exported to PDF. <a href="../en/">More about Wibblo</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav>
+    <a href="../privacidad/#en">Privacy Policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+    <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20en">Contact</a>
+    <a class="kaeli-link" href="https://kaeliapps.com/"><span>An app by</span><img src="https://kaeliapps.com/kaeli_logo_horizontal.png" alt="Kaeli" height="26" onerror="this.replaceWith(document.createTextNode('Kaeli'))"></a>
+  </nav>
+  <p>© Kaeli · Wibblo</p>
+</footer>
+
+<dialog class="lightbox" aria-label="Made with Wibblo">
+  <button class="close" type="button" aria-label="Close">×</button>
+  <img alt="">
+  <p class="caption"></p>
+</dialog>
+<script id="strings" type="application/json">{"video": "Video", "close": "Close"}</script>
+<!-- Cloudflare Web Analytics: cuenta visitas sin cookies ni datos personales --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "67a3142fce89416aa6cee8fe54237c55"}'></script>
+</body>
+</html>
