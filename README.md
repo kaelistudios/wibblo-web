@@ -40,6 +40,12 @@ python3 fuente/build.py
   las actividades son los mismos de la app (`.arb`).
 - **Estilos y comportamiento:** `estilos.css` y `sitio.js` (se editan directo,
   sin volver a armar).
+- **Modo claro u oscuro:** por defecto, el del dispositivo. El botón de la barra de arriba (`.theme`) cambia al
+  otro y lo recuerda en ese navegador (`localStorage`, clave `wibblo.theme`, sin cookies). Un script corto en el
+  `<head>`, antes de los estilos, aplica la elección (`data-theme` en `<html>`) para que no parpadee. Está en las 4
+  páginas principales (`fuente/build.py`), `/christmas/` y `/baby-shower/`; los colores oscuros de `estilos.css` van
+  dos veces (para el dispositivo y para `data-theme="dark"`). `/privacidad/` y `/descargar/` no tienen barra y siguen
+  el modo del dispositivo.
 - **Imágenes:**
   - `img/generadores/` y `img/mascota/`: íconos y mascota, tomados de la app.
   - `img/ejemplos/<es|en>/`: fichas reales; fr y pt muestran las de inglés.
@@ -68,16 +74,32 @@ y no poner precios, porque cambian por país y por tienda.
 El patrón (DNS, repos, cómo agregar otra app) está documentado en el README de
 `kaelistudios.github.io`.
 
-## `/christmas/` (campaña de Navidad 2026, rama `christmas`, sin publicar)
+## `/christmas/` (campaña de Navidad 2026, publicada el 30 nov 2026)
 
 Página en inglés para los pines de Pinterest: título, 4 fichas reales de la temporada (`christmas/img/`, sacadas de
-los PDF de ejemplo de la app), una línea sobre Wibblo y los dos botones de tienda. Se escribe a mano (no la arma
+los PDF de ejemplo de la app), una línea sobre Wibblo y los dos botones de tienda. La imagen al compartir es
+`christmas/img/family-bingo-og.jpg` (JPG: no todas las redes leen webp en `og:image`). Se escribe a mano (no la arma
 `fuente/build.py`) y no está en el `sitemap.xml`.
 
 - **App Store:** la página de producto personalizada «Christmas» (aprobada el 30 nov 2026):
   `https://apps.apple.com/app/id6819557562?ppid=7a2e2eeb-b025-4c3a-8c45-366dd54d66b9`.
 - **Google Play:** la ficha normal de la app. La ficha navideña de Google (`christmas`) se muestra por país, no por
   enlace.
-- Se mezcla a `main` solo cuando la 1.0.2 esté aprobada en las dos tiendas. Después del 6 de enero, quitarla o
-  dejarla sin enlaces de temporada.
+- Después del 6 de enero, quitarla o dejarla sin enlaces de temporada.
 - Ningún texto dice «free» ni precios.
+
+## `/baby-shower/` (pines de baby shower, todo el año)
+
+Página en inglés para los pines de Pinterest de baby shower, escrita a mano como `/christmas/` (no la arma
+`fuente/build.py`), y sí está en el `sitemap.xml`.
+
+- **Galería:** las 6 fichas de `Claude outputs/publicidad/en/baby_shower/` (las genera
+  `tool/generate_marketing_pdfs.dart` con `MKT_SET=baby_shower` en el repo de la app), en `baby-shower/img/`:
+  `<nombre>.webp` (1200 px de ancho, la que se abre en grande) y `<nombre>-mini.webp` (480 px).
+- **Pasos:** `step-1.webp` a `step-3.webp`, capturas de la app en inglés de
+  `integration_test/baby_shower_web_shots_test.dart` (repo de la app).
+- **Imagen al compartir:** `baby-shower/img/bingo-girl-og.jpg`.
+- **Tiendas:** las fichas normales (no hay página de producto personalizada de baby shower en App Store).
+- **Pro:** el aviso dice qué es Pro (dibujos, fondos y contenido de baby shower) y qué deja la versión gratis (5
+  fichas por semana con tus palabras, con marca de agua). Sin precios. Nunca «free printable».
+

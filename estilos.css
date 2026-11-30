@@ -25,8 +25,10 @@
   --radius: 22px;
   color-scheme: light dark;
 }
+/* Modo oscuro: el del dispositivo, salvo que la persona elija otro con el botón de la barra (data-theme en <html>,
+   guardado en localStorage por sitio.js y aplicado antes de pintar por el script del <head>). */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --brand: #6B9BFF;
     --brand-deep: #A8C3FF;
     --brand-soft: #1C2A4D;
@@ -42,6 +44,23 @@
     --shadow: 0 10px 30px rgba(0, 0, 0, .35);
   }
 }
+:root[data-theme="dark"] {
+  --brand: #6B9BFF;
+  --brand-deep: #A8C3FF;
+  --brand-soft: #1C2A4D;
+  --ink: #F1F1F4;
+  --muted: #C7C7CC;
+  --bg: #121214;
+  --bg-alt: #17191F;
+  --card: #1E1F24;
+  --line: #34353B;
+  --games: #3A2328; --games-vivid: #FF7A92;
+  --acts: #1D3329; --acts-vivid: #3FE0BE;
+  --math: #1C2B3D; --math-vivid: #5BC0FF;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
@@ -71,7 +90,18 @@ a { color: var(--brand); }
 .menu a { color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 999px; font-weight: 700; font-size: .95rem; }
 .menu a:hover { background: var(--brand-soft); }
 .get { background: var(--brand); color: #fff; text-decoration: none; padding: 9px 18px; border-radius: 999px; font-weight: 700; }
-@media (prefers-color-scheme: dark) { .get { color: #0B1430; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .get { color: #0B1430; } }
+:root[data-theme="dark"] .get { color: #0B1430; }
+/* Botón de modo claro u oscuro: solo con JavaScript (la clase can-theme la pone el script del <head>). Muestra la luna
+   en modo claro y el sol en modo oscuro. */
+.theme { display: none; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; flex: 0 0 auto; }
+.can-theme .theme { display: inline-grid; }
+.theme:hover { background: var(--brand-soft); }
+.theme:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.theme .sun { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme .moon { display: none; } :root:not([data-theme="light"]) .theme .sun { display: block; } }
+:root[data-theme="dark"] .theme .moon { display: none; }
+:root[data-theme="dark"] .theme .sun { display: block; }
 .langs { position: relative; }
 .langs summary { list-style: none; cursor: pointer; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); font-weight: 700; font-size: .9rem; }
 .langs summary::-webkit-details-marker { display: none; }
@@ -257,4 +287,5 @@ a { color: var(--brand); }
 .foot .kaeli-link:hover { border-color: var(--brand); color: var(--ink); }
 .kaeli-link img { display: block; height: 26px; width: auto; }
 /* El logo tiene letras azul marino: en tema oscuro va sobre una pastilla clara para que se lea */
-@media (prefers-color-scheme: dark) { .kaeli-link img { background: #fff; border-radius: 8px; padding: 3px 6px; box-sizing: content-box; height: 22px; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .kaeli-link img { background: #fff; border-radius: 8px; padding: 3px 6px; box-sizing: content-box; height: 22px; } }
+:root[data-theme="dark"] .kaeli-link img { background: #fff; border-radius: 8px; padding: 3px 6px; box-sizing: content-box; height: 22px; }

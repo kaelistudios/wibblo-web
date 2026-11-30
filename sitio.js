@@ -62,6 +62,27 @@
     })
     .catch(function () {});
 
+  // Modo claro u oscuro: el botón de la barra cambia al otro y lo recuerda en este navegador (localStorage, sin
+  // cookies). Sin elección guardada se sigue el modo del dispositivo; el script del <head> lo aplica antes de pintar.
+  var themeBtn = document.querySelector('.theme');
+  if (themeBtn) {
+    var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    var current = function () { return html.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'); };
+    var label = function () {
+      var text = themeBtn.getAttribute(current() === 'dark' ? 'data-label-light' : 'data-label-dark');
+      themeBtn.setAttribute('aria-label', text);
+      themeBtn.title = text;
+    };
+    label();
+    themeBtn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      try { localStorage.setItem('wibblo.theme', next); } catch (e) {}
+      label();
+    });
+    if (mq && mq.addEventListener) mq.addEventListener('change', label);
+  }
+
   // Galería en grande.
   var box = document.querySelector('.lightbox');
   if (box && box.showModal) {

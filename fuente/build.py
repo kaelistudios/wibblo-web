@@ -167,6 +167,14 @@ def page(lang, t):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{SITE}/og-wibblo.png">
+<script>
+  // Modo claro u oscuro elegido en este navegador (si no, el del dispositivo). Va antes de pintar: sin parpadeo.
+  (function () {{
+    var h = document.documentElement;
+    h.className += ' can-theme';
+    try {{ var t = localStorage.getItem('wibblo.theme'); if (t === 'light' || t === 'dark') h.setAttribute('data-theme', t); }} catch (e) {{}}
+  }})();
+</script>
 <link rel="preload" href="{base}fonts/Fredoka-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}estilos.css">
 <script src="{base}ajustes.js"></script>
@@ -206,6 +214,7 @@ def page(lang, t):
     <summary aria-label="{e(nav['language'])}">{lang.upper()}</summary>
     <div>{langs_menu}</div>
   </details>
+  <button class="theme" type="button" data-label-dark="{e(nav['theme_dark'])}" data-label-light="{e(nav['theme_light'])}" aria-label="{e(nav['theme_dark'])}"><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
   <a class="get" href="#download">{e(nav['download'])}</a>
 </header>
 

@@ -11,7 +11,9 @@
     "plans": "Grátis e Pro",
     "faq": "Perguntas",
     "download": "Baixar",
-    "language": "Idioma"
+    "language": "Idioma",
+    "theme_dark": "Mudar para o modo escuro",
+    "theme_light": "Mudar para o modo claro"
   },
   "hero": {
     "title": "Transforme suas ideias em atividades para imprimir.",

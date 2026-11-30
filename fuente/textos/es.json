@@ -11,7 +11,9 @@
     "plans": "Gratis y Pro",
     "faq": "Preguntas",
     "download": "Descargar",
-    "language": "Idioma"
+    "language": "Idioma",
+    "theme_dark": "Cambiar a modo oscuro",
+    "theme_light": "Cambiar a modo claro"
   },
   "hero": {
     "title": "Convierte tus ideas en actividades imprimibles.",

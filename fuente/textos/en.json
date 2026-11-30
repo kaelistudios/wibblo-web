@@ -11,7 +11,9 @@
     "plans": "Free and Pro",
     "faq": "FAQ",
     "download": "Download",
-    "language": "Language"
+    "language": "Language",
+    "theme_dark": "Switch to dark mode",
+    "theme_light": "Switch to light mode"
   },
   "hero": {
     "title": "Turn your ideas into printable activities.",

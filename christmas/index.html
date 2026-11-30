@@ -13,9 +13,19 @@
 <meta property="og:title" content="Christmas and New Year games to print">
 <meta property="og:description" content="Family picture bingo, Christmas word search, gift exchange bingo and New Year's games, ready to print with the Wibblo app.">
 <meta property="og:url" content="https://wibblo.kaeliapps.com/christmas/">
-<meta property="og:image" content="https://wibblo.kaeliapps.com/christmas/img/family-bingo.webp">
+<meta property="og:image" content="https://wibblo.kaeliapps.com/christmas/img/family-bingo-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1553">
 <meta property="og:image:alt" content="Family Christmas Bingo made with Wibblo">
 <meta name="twitter:card" content="summary_large_image">
+<script>
+  // Modo claro u oscuro elegido en este navegador (si no, el del dispositivo). Va antes de pintar: sin parpadeo.
+  (function () {
+    var h = document.documentElement;
+    h.className += ' can-theme';
+    try { var t = localStorage.getItem('wibblo.theme'); if (t === 'light' || t === 'dark') h.setAttribute('data-theme', t); } catch (e) {}
+  })();
+</script>
 <link rel="preload" href="../fonts/Fredoka-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../estilos.css">
 <style>
@@ -40,6 +50,7 @@
 <a class="skip" href="#main">Wibblo</a>
 <header class="top">
   <a class="brand" href="../en/"><img src="../icon.png" width="40" height="40" alt=""><span>Wibblo</span></a>
+  <button class="theme" type="button" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
   <a class="get" href="#download">Download</a>
 </header>
 
@@ -54,7 +65,6 @@
       <div class="stores">
         <a class="store appstore" href="https://apps.apple.com/app/id6819557562?ppid=7a2e2eeb-b025-4c3a-8c45-366dd54d66b9"><span class="yours">Your store</span><img src="../badges/app-store-en.svg" width="168" height="56" alt="Download on the App Store"></a>
         <a class="store play" href="https://play.google.com/store/apps/details?id=com.kaeli.wibblo"><span class="yours">Your store</span><img src="../badges/google-play-en.png" width="188" height="56" alt="Get it on Google Play"></a>
-        <span class="store play-soon">Coming soon to Google Play</span>
       </div>
     </div>
     <div class="hero-art">
