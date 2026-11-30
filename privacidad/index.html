@@ -4,72 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wibblo · Política de privacidad / Privacy Policy</title>
+<meta name="description" content="Política de privacidad de Wibblo: tus fichas se quedan en tu teléfono; estadísticas de uso anónimas solo con tu permiso.">
+<link rel="canonical" href="https://wibblo.kaeliapps.com/privacidad/">
 <style>
-  :root { --text:#1f1f24; --muted:#5f6368; --accent:#4a9eff; --bg:#ffffff; --card:#f6f8fb; }
+  :root { --text:#1f1f24; --muted:#5f6368; --accent:#2f7fe0; --bg:#ffffff; --card:#f6f8fb; --line:#e3e6eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text:#e8eaed; --muted:#a8adb4; --accent:#7ab6ff; --bg:#16171b; --card:#22242a; --line:#33363d; }
+  }
   body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.6; }
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { font-size:1.8rem; margin:0 0 4px; }
+  h1 { font-size:1.8rem; line-height:1.25; margin:0 0 4px; }
   h2 { font-size:1.25rem; margin:32px 0 8px; }
-  h3 { font-size:1.05rem; margin:24px 0 4px; }
   p, li { font-size:1rem; }
+  li { margin:4px 0; }
   .muted { color:var(--muted); font-size:.95rem; }
-  nav { background:var(--card); border-radius:12px; padding:12px 16px; margin:16px 0 8px; }
-  nav a { color:var(--accent); margin-right:16px; font-weight:600; text-decoration:none; }
-  hr { border:none; border-top:1px solid #e3e6eb; margin:48px 0; }
-  a { color:var(--accent); }
+  nav { background:var(--card); border-radius:12px; padding:12px 16px; margin:16px 0 8px; display:flex; flex-wrap:wrap; gap:8px 20px; }
+  nav a { color:var(--accent); font-weight:600; text-decoration:none; }
+  hr { border:none; border-top:1px solid var(--line); margin:48px 0; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+  code { background:var(--card); border-radius:4px; padding:1px 4px; font-size:.92em; overflow-wrap:anywhere; }
+  .foot { border-top:1px solid var(--line); padding:28px 16px 40px; text-align:center; color:var(--muted); font-size:.92rem; }
+  .foot nav { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px 22px; background:none; padding:0; margin:0; }
+  .foot a { color:var(--text); font-weight:700; text-decoration:none; }
+  .foot p { margin:14px 0 0; }
+  .foot .kaeli-link { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:4px 12px 4px 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--muted); font-weight:600; }
+  .kaeli-link img { display:block; height:26px; width:auto; }
+  /* El logo tiene letras azul marino: en tema oscuro va sobre una pastilla clara para que se lea */
+  @media (prefers-color-scheme: dark) { .kaeli-link img { background:#fff; border-radius:8px; padding:3px 6px; box-sizing:content-box; height:22px; } }
 </style>
 </head>
 <body>
 <main>
 
-<nav><a href="#es">Español</a><a href="#en">English</a></nav>
+<nav aria-label="Idioma / Language"><a href="#es" hreflang="es">Español</a><a href="#en" hreflang="en">English</a><a href="#fr" hreflang="fr">Français</a><a href="#pt" hreflang="pt">Português</a></nav>
 
 <!-- ===================== ESPAÑOL ===================== -->
 <section id="es" lang="es">
 <h1>Política de privacidad de Wibblo</h1>
-<p class="muted">Última actualización: 29 de septiembre de 2026</p>
-
-<p>Wibblo es una aplicación para crear fichas y actividades imprimibles (bingos, sopas de letras, crucigramas, ejercicios de matemáticas y más). La desarrolla <strong>Kaeli</strong>, con sede en Costa Rica. Esta política explica qué información usa la app y cómo la protege.</p>
-
-<p><strong>En resumen: Wibblo no recopila, no guarda en servidores y no comparte tus datos personales.</strong> No necesitas crear una cuenta, no mostramos anuncios y no usamos herramientas de análisis ni de seguimiento.</p>
-<p>Esto se refiere a la app. Este sitio web (wibblo.kaeliapps.com) solo cuenta visitas de forma anónima con Cloudflare Web Analytics, sin cookies y sin datos personales.</p>
-
-<h2>1. Información que se guarda en tu dispositivo</h2>
-<p>Todo lo que creas con Wibblo se guarda <strong>únicamente en tu teléfono o tableta</strong>:</p>
+<p class="muted">Última actualización: 30 de noviembre de 2026</p>
+<p>Wibblo es una aplicación para crear fichas y actividades imprimibles (bingo, sopa de letras, crucigramas, ejercicios de matemáticas y más). La desarrolla Kaeli (Dinia Susana Campos Vargas), en Costa Rica; puedes escribirnos a <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20es">soporte+wibblo@kaeliapps.com</a>. Esta política explica qué información usa la app, para qué y cómo la protege.</p>
+<p><strong>En resumen:</strong></p>
+<ul>
+  <li>Lo que creas con Wibblo (fichas, palabras, imágenes) se queda en tu teléfono. Kaeli no lo recibe.</li>
+  <li>No necesitas cuenta. No hay anuncios ni seguimiento entre apps.</li>
+  <li>Wibblo te pregunta una vez si quieres compartir <strong>estadísticas de uso anónimas</strong>. Solo si dices «Sí», la app envía qué partes se usan, <strong>nunca lo que escribes en las fichas</strong>. Puedes cambiarlo cuando quieras en Ajustes.</li>
+</ul>
+<p>Esta política habla de la app. Este sitio web (wibblo.kaeliapps.com) solo cuenta visitas de forma anónima con Cloudflare Web Analytics, sin cookies y sin datos personales.</p>
+<h2>1. Lo que se guarda en tu teléfono</h2>
+<p>Todo lo que creas con Wibblo se guarda únicamente en tu teléfono o tableta:</p>
 <ul>
   <li>El contenido que escribes (palabras, preguntas, respuestas, títulos, etc.).</li>
-  <li>Las fichas que guardas en "Mis fichas".</li>
-  <li>Tus preferencias (idioma, tema, color) y el contador de fichas gratuitas.</li>
+  <li>Las fichas que se guardan en «Mis fichas».</li>
+  <li>Tus preferencias (idioma, tema, color, tu respuesta sobre las estadísticas) y el contador de fichas gratis.</li>
   <li>Las imágenes que eliges o tomas para tus fichas.</li>
 </ul>
-<p>Kaeli no tiene acceso a esta información. No se sincroniza con ninguna nube y se elimina si desinstalas la app o borras sus datos desde los ajustes del teléfono.</p>
-
-<h2>2. Permisos de la app</h2>
+<p>Kaeli no tiene acceso a esta información. No se sincroniza con ninguna nube y se borra si desinstalas la app o borras sus datos desde los ajustes del teléfono.</p>
+<p><strong>Datos de niñas y niños en las fichas.</strong> Si escribes en tus fichas nombres u otros datos de niñas y niños (por ejemplo, para un bingo familiar), esos datos se quedan solo en tu teléfono. Kaeli nunca los recibe y no forman parte de las estadísticas de uso.</p>
+<h2>2. Estadísticas de uso anónimas (solo con tu permiso)</h2>
+<p>La primera vez que llegas al inicio, Wibblo te pregunta si quieres compartir estadísticas de uso anónimas. Las dos respuestas, «Sí» y «No», tienen el mismo peso, y Wibblo funciona igual con cualquiera de las dos, también Wibblo Pro. Puedes cambiar tu respuesta cuando quieras en <strong>Ajustes → Estadísticas de uso</strong>.</p>
+<p><strong>Si dices «No» o no respondes,</strong> la app no envía nada ni se conecta para esto.</p>
+<p><strong>Si dices «Sí»,</strong> la app envía a nuestro proveedor de estadísticas, PostHog, avisos como estos:</p>
 <ul>
-  <li><strong>Cámara:</strong> solo si decides tomar una foto para usarla en una ficha (por ejemplo, en el bingo de imágenes). La foto se queda en tu dispositivo.</li>
-  <li><strong>Fotos / galería:</strong> se usa el selector de fotos del sistema solo cuando eliges una imagen. La app únicamente recibe la imagen que tú seleccionas.</li>
-  <li><strong>Internet:</strong> se usa solo para procesar la suscripción Pro a través de Google Play. La app no envía tu contenido a internet.</li>
+  <li>qué actividad se abrió y hasta qué paso se llegó;</li>
+  <li>si se generó una ficha, si se usó contenido listo y de qué tema (por ejemplo, «animales»), y si se abrió o compartió el PDF;</li>
+  <li>si se volvió a abrir una ficha guardada;</li>
+  <li>si se llegó al límite de fichas gratis, si se vio la pantalla de Wibblo Pro y si se compró o restauró una suscripción (solo el plan, mensual o anual; nunca datos de pago).</li>
 </ul>
-
-<h2>3. Compras y suscripción Pro</h2>
-<p>Las suscripciones se procesan mediante <strong>Google Play</strong>. Kaeli no recibe ni almacena tus datos de pago (tarjeta, dirección de facturación, etc.). Google Play solo le indica a la app si tienes una suscripción activa. El tratamiento de esos datos se rige por la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.</p>
-
-<h2>4. Compartir e imprimir</h2>
-<p>Cuando exportas una ficha en PDF y la compartes o imprimes, lo haces con las herramientas de tu dispositivo y hacia el destino que tú eliges (correo, WhatsApp, impresora, etc.). Wibblo no envía esos archivos a ningún otro lugar. Si activas la opción, el PDF incluye un código QR que enlaza a la página de Wibblo en Google Play. Ese código no contiene información personal.</p>
-
-<h2>5. Datos de menores</h2>
-<p>Wibblo está pensada para que la usen personas adultas. No está dirigida a menores de edad y no recopila información de ninguna persona, incluidos niños y niñas.</p>
-
-<h2>6. Seguridad</h2>
-<p>Como tus datos no salen de tu dispositivo, su protección depende también de la seguridad de tu teléfono (bloqueo de pantalla, actualizaciones). Te recomendamos usar la opción "Compartir" para guardar copias de las fichas importantes.</p>
-
-<h2>7. Tus derechos</h2>
-<p>Puedes ver, modificar o eliminar tu información en cualquier momento desde la propia app, o borrarla por completo desinstalando Wibblo. Como no guardamos datos en servidores, no hay información tuya en poder de Kaeli que debamos entregar, corregir o eliminar.</p>
-
-<h2>8. Cambios en esta política</h2>
-<p>Si la app cambia su forma de manejar la información (por ejemplo, si en el futuro se agregan copias en la nube), actualizaremos esta página y la fecha de "Última actualización" antes de que el cambio entre en vigor.</p>
-
-<h2>9. Contacto</h2>
+<p><strong>Nunca se envía el contenido de las fichas:</strong> ni palabras, ni títulos, ni preguntas, ni nombres, ni imágenes. Cada aviso tiene una lista cerrada de datos permitidos, y la app descarta cualquier aviso que no la cumpla.</p>
+<p><strong>Datos técnicos que se agregan solos.</strong> El kit de PostHog (SDK) añade a cada aviso: el modelo general del aparato (por ejemplo, «iPhone»), el sistema y su versión, el tamaño de la pantalla, el idioma, la zona horaria, la versión de Wibblo, si está conectado por wifi y si es un emulador. También guarda en tu teléfono un <strong>identificador al azar</strong> para contar los avisos de un mismo teléfono. Ese identificador no dice quién eres, no está unido a ninguna cuenta y cambia si apagas las estadísticas y las vuelves a encender.</p>
+<p><strong>Lo que no se hace:</strong> PostHog recibe la dirección IP al conectarse, como cualquier servidor, pero no la guarda ni la usa para ubicarte. No se crean perfiles con tu nombre o correo, no se graba la pantalla y no se cruzan datos con otras apps ni para publicidad.</p>
+<p><strong>Conexiones.</strong> Con «Sí», la app:</p>
+<ul>
+  <li>lee un archivo de nuestra web, alojada en GitHub Pages (<code>wibblo.kaeliapps.com/config.json</code>), para saber si la medición está encendida. Así podemos apagarla para todos sin publicar una versión nueva. Al leerlo, GitHub, como cualquier servidor web, recibe la dirección IP del teléfono (<a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Política de privacidad de GitHub</a>);</li>
+  <li>al arrancar, pide a PostHog su configuración y después envía los avisos.</li>
+</ul>
+<p><strong>Dónde y cuánto tiempo.</strong> Las estadísticas se guardan en servidores de PostHog en la Unión Europea (Frankfurt, Alemania) y se borran después de unos 12 meses.</p>
+<p><strong>Base legal.</strong> Tu consentimiento. Puedes retirarlo en cualquier momento en Ajustes, sin que cambie nada más en la app.</p>
+<h2>3. Permisos de la app</h2>
+<ul>
+  <li><strong>Cámara:</strong> solo si decides tomar una foto para una ficha (por ejemplo, en el bingo de imágenes). La foto se queda en tu teléfono.</li>
+  <li><strong>Fotos / galería:</strong> se usa el selector de fotos del sistema solo cuando eliges una imagen. La app únicamente recibe la imagen que seleccionas.</li>
+  <li><strong>Internet:</strong> para las compras de Wibblo Pro y, solo si dijiste «Sí», para las estadísticas de uso. La app nunca envía tus fichas ni lo que escribes.</li>
+</ul>
+<h2>4. Compras y suscripción Pro</h2>
+<p>Las suscripciones se procesan mediante <strong>Google Play</strong> (Android) o el <strong>App Store</strong> de Apple (iPhone). Kaeli no recibe ni guarda tus datos de pago (tarjeta, dirección de facturación, etc.). La tienda solo le dice a la app si tienes una suscripción activa.</p>
+<p>En Android, la librería de pagos de Google Play también envía a Google datos técnicos sobre su propio funcionamiento. Esos datos y los de tu compra los trata cada tienda según su política: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Política de privacidad de Apple</a>.</p>
+<h2>5. Compartir e imprimir</h2>
+<p>Cuando exportas una ficha en PDF y la compartes o imprimes, lo haces con las herramientas de tu teléfono y hacia el destino que tú eliges (correo, mensajería, impresora, etc.). Wibblo no envía esos archivos a ningún otro lugar.</p>
+<p>Al pie de las fichas puede ir un código QR que lleva a <code>wibblo.kaeliapps.com/descargar</code>, una página que manda a cada teléfono a su tienda (Google Play o App Store). El código no contiene información personal.</p>
+<h2>6. Menores</h2>
+<p>Wibblo está pensada para personas adultas que crean actividades, por ejemplo para jugar o repasar en familia. No está dirigida a menores de edad. Quien juega con las fichas impresas puede ser un niño o una niña, pero no usa la app. Ver también «Datos de niñas y niños en las fichas», en el punto 1.</p>
+<h2>7. Seguridad</h2>
+<p>Tus fichas no salen de tu teléfono, así que su protección depende también de la seguridad del teléfono (bloqueo de pantalla, actualizaciones). Te recomendamos usar «Compartir» para guardar copias de las fichas importantes. Las estadísticas de uso, si las aceptas, viajan cifradas (HTTPS).</p>
+<h2>8. Tus derechos</h2>
+<ul>
+  <li>Puedes ver, cambiar o borrar tus fichas y ajustes cuando quieras desde la app, o borrarlo todo desinstalando Wibblo.</li>
+  <li>Puedes aceptar o rechazar las estadísticas de uso, y cambiar tu respuesta en <strong>Ajustes → Estadísticas de uso</strong>.</li>
+  <li>Las estadísticas no llevan tu nombre ni tu correo, así que normalmente no podemos saber cuáles son tuyas. Si quieres ejercer tus derechos de acceso, rectificación, supresión u oposición sobre ellas, o tienes cualquier duda, escríbenos a <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20es">soporte+wibblo@kaeliapps.com</a> y te ayudamos.</li>
+  <li>Si vives en la Unión Europea, en Brasil o en otro país con una autoridad de protección de datos, puedes presentar un reclamo ante ella. En Costa Rica, la autoridad es la Agencia de Protección de Datos de los Habitantes (PRODHAB).</li>
+</ul>
+<h2>9. Cambios en esta política</h2>
+<p>Si la app cambia su forma de manejar la información, actualizaremos esta página y la fecha de «Última actualización» antes de que el cambio entre en vigor.</p>
+<h2>10. Contacto</h2>
 <p>Si tienes preguntas sobre esta política, escríbenos a <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20es">soporte+wibblo@kaeliapps.com</a>.</p>
 </section>
 
@@ -78,53 +114,239 @@
 <!-- ===================== ENGLISH ===================== -->
 <section id="en" lang="en">
 <h1>Wibblo Privacy Policy</h1>
-<p class="muted">Last updated: September 29, 2026</p>
-
-<p>Wibblo is an app for creating printable worksheets and activities (bingo cards, word searches, crosswords, math practice and more). It is developed by <strong>Kaeli</strong>, based in Costa Rica. This policy explains what information the app uses and how it is protected.</p>
-
-<p><strong>In short: Wibblo does not collect, store on servers, or share your personal data.</strong> You don't need an account, we don't show ads, and we don't use analytics or tracking tools.</p>
-<p>This refers to the app. This website (wibblo.kaeliapps.com) only counts visits anonymously with Cloudflare Web Analytics, without cookies or personal data.</p>
-
-<h2>1. Information stored on your device</h2>
-<p>Everything you create with Wibblo is stored <strong>only on your phone or tablet</strong>:</p>
+<p class="muted">Last updated: November 30, 2026</p>
+<p>Wibblo is an app for creating printable worksheets and activities (bingo, word search, crosswords, math practice and more). It is developed by Kaeli (Dinia Susana Campos Vargas), in Costa Rica; you can write to us at <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20en">soporte+wibblo@kaeliapps.com</a>. This policy explains what information the app uses, why, and how it is protected.</p>
+<p><strong>In short:</strong></p>
+<ul>
+  <li>What you create with Wibblo (worksheets, words, images) stays on your phone. Kaeli does not receive it.</li>
+  <li>You don't need an account. There are no ads and no tracking across apps.</li>
+  <li>Wibblo asks you once whether you want to share <strong>anonymous usage statistics</strong>. Only if you say "Yes" does the app send which parts are used, <strong>never what you write in your worksheets</strong>. You can change this anytime in Settings.</li>
+</ul>
+<p>This policy is about the app. This website (wibblo.kaeliapps.com) only counts visits anonymously with Cloudflare Web Analytics, without cookies and without personal data.</p>
+<h2>1. What is stored on your phone</h2>
+<p>Everything you create with Wibblo is stored only on your phone or tablet:</p>
 <ul>
   <li>The content you type (words, questions, answers, titles, etc.).</li>
-  <li>The worksheets you save in "My sheets".</li>
-  <li>Your preferences (language, theme, color) and the free-sheet counter.</li>
+  <li>The worksheets saved in "My worksheets".</li>
+  <li>Your preferences (language, theme, color, your answer about statistics) and the free worksheet counter.</li>
   <li>The images you choose or take for your worksheets.</li>
 </ul>
-<p>Kaeli has no access to this information. It is not synced to any cloud, and it is deleted if you uninstall the app or clear its data from your device settings.</p>
-
-<h2>2. App permissions</h2>
+<p>Kaeli has no access to this information. It is not synced to any cloud, and it is deleted if you uninstall the app or clear its data in your phone's settings.</p>
+<p><strong>Children's information in your worksheets.</strong> If you write children's names or other details in your worksheets (for example, for a family bingo), that information stays only on your phone. Kaeli never receives it, and it is never part of the usage statistics.</p>
+<h2>2. Anonymous usage statistics (only with your permission)</h2>
+<p>The first time you reach the home screen, Wibblo asks whether you want to share anonymous usage statistics. Both answers, "Yes" and "No", are given equal weight, and Wibblo works the same with either one, including Wibblo Pro. You can change your answer anytime in <strong>Settings → Usage statistics</strong>.</p>
+<p><strong>If you say "No" or don't answer,</strong> the app sends nothing and makes no connection for this.</p>
+<p><strong>If you say "Yes",</strong> the app sends our statistics provider, PostHog, notices like these:</p>
 <ul>
-  <li><strong>Camera:</strong> used only if you choose to take a photo for a worksheet (for example, picture bingo). The photo stays on your device.</li>
-  <li><strong>Photos / gallery:</strong> the system photo picker is used only when you choose an image. The app receives only the image you select.</li>
-  <li><strong>Internet:</strong> used only to process the Pro subscription through Google Play. The app does not send your content to the internet.</li>
+  <li>which activity was opened and which step was reached;</li>
+  <li>whether a worksheet was generated, whether ready-made content was used and its topic (for example, "animals"), and whether the PDF was opened or shared;</li>
+  <li>whether a saved worksheet was opened again;</li>
+  <li>whether the free worksheet limit was reached, whether the Wibblo Pro screen was viewed, and whether a subscription was purchased or restored (only the plan, monthly or yearly; never payment details).</li>
 </ul>
+<p><strong>The content of your worksheets is never sent:</strong> no words, titles, questions, names or images. Each notice has a closed list of allowed data, and the app discards any notice that doesn't follow it.</p>
+<p><strong>Technical data added automatically.</strong> The PostHog kit (SDK) adds to each notice: the general device model (for example, "iPhone"), the operating system and its version, the screen size, the language, the time zone, the Wibblo version, whether it is connected by Wi-Fi and whether it is an emulator. It also stores a <strong>random identifier</strong> on your phone to count the notices from the same phone. That identifier doesn't say who you are, isn't linked to any account, and changes if you turn statistics off and back on.</p>
+<p><strong>What is not done:</strong> PostHog receives the IP address when connecting, like any server, but does not store it or use it to locate you. No profiles with your name or email are created, the screen is not recorded, and data is not combined with other apps or used for advertising.</p>
+<p><strong>Connections.</strong> With "Yes", the app:</p>
+<ul>
+  <li>reads a file on our website, hosted on GitHub Pages (<code>wibblo.kaeliapps.com/config.json</code>), to know whether statistics are switched on. This lets us turn them off for everyone without releasing a new version. When the file is read, GitHub, like any web server, receives the phone's IP address (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>);</li>
+  <li>at startup, asks PostHog for its configuration and then sends the notices.</li>
+</ul>
+<p><strong>Where and for how long.</strong> Statistics are stored on PostHog servers in the European Union (Frankfurt, Germany) and are deleted after about 12 months.</p>
+<p><strong>Legal basis.</strong> Your consent. You can withdraw it at any time in Settings, without anything else changing in the app.</p>
+<h2>3. App permissions</h2>
+<ul>
+  <li><strong>Camera:</strong> only if you decide to take a photo for a worksheet (for example, in picture bingo). The photo stays on your phone.</li>
+  <li><strong>Photos / gallery:</strong> the system photo picker is used only when you choose an image. The app only receives the image you select.</li>
+  <li><strong>Internet:</strong> for Wibblo Pro purchases and, only if you said "Yes", for usage statistics. The app never sends your worksheets or what you write.</li>
+</ul>
+<h2>4. Purchases and Pro subscription</h2>
+<p>Subscriptions are processed through <strong>Google Play</strong> (Android) or Apple's <strong>App Store</strong> (iPhone). Kaeli does not receive or store your payment details (card, billing address, etc.). The store only tells the app whether you have an active subscription.</p>
+<p>On Android, the Google Play billing library also sends Google technical data about how it works. That data and your purchase data are handled by each store under its own policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+<h2>5. Sharing and printing</h2>
+<p>When you export a worksheet as a PDF and share or print it, you do so with your phone's tools and to the destination you choose (email, messaging, printer, etc.). Wibblo does not send those files anywhere else.</p>
+<p>The footer of the worksheets may include a QR code that leads to <code>wibblo.kaeliapps.com/descargar</code>, a page that sends each phone to its store (Google Play or App Store). The code contains no personal information.</p>
+<h2>6. Minors</h2>
+<p>Wibblo is designed for adults who create activities, for example to play or practice as a family. It is not directed at minors. The person who plays with the printed worksheets may be a child, but they don't use the app. See also "Children's information in your worksheets", in section 1.</p>
+<h2>7. Security</h2>
+<p>Your worksheets don't leave your phone, so their protection also depends on your phone's security (screen lock, updates). We recommend using "Share" to keep copies of important worksheets. Usage statistics, if you accept them, travel encrypted (HTTPS).</p>
+<h2>8. Your rights</h2>
+<ul>
+  <li>You can view, change or delete your worksheets and settings anytime in the app, or delete everything by uninstalling Wibblo.</li>
+  <li>You can accept or decline usage statistics, and change your answer in <strong>Settings → Usage statistics</strong>.</li>
+  <li>Statistics don't carry your name or email, so we usually can't tell which ones are yours. If you want to exercise your rights of access, rectification, erasure or objection regarding them, or have any question, write to us at <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20en">soporte+wibblo@kaeliapps.com</a> and we'll help you.</li>
+  <li>If you live in the European Union, in Brazil or in another country with a data protection authority, you can file a complaint with it. In Costa Rica, the authority is the Agencia de Protección de Datos de los Habitantes (PRODHAB).</li>
+</ul>
+<h2>9. Changes to this policy</h2>
+<p>If the app changes the way it handles information, we will update this page and the "Last updated" date before the change takes effect.</p>
+<h2>10. Contact</h2>
+<p>If you have questions about this policy, write to us at <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20en">soporte+wibblo@kaeliapps.com</a>.</p>
+</section>
 
-<h2>3. Purchases and Pro subscription</h2>
-<p>Subscriptions are processed by <strong>Google Play</strong>. Kaeli does not receive or store your payment details (card, billing address, etc.). Google Play only tells the app whether you have an active subscription. That data is handled under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+<hr>
 
-<h2>4. Sharing and printing</h2>
-<p>When you export a worksheet as a PDF and share or print it, you do so with your device's own tools and to the destination you choose (email, messaging apps, printer, etc.). Wibblo does not send those files anywhere else. If you turn the option on, the PDF includes a QR code linking to Wibblo's Google Play page. The code contains no personal information.</p>
+<!-- ===================== FRANÇAIS ===================== -->
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité de Wibblo</h1>
+<p class="muted">Dernière mise à jour : 30 novembre 2026</p>
+<p>Wibblo est une application pour créer des fiches et des activités à imprimer (bingo, mots mêlés, mots croisés, exercices de mathématiques et plus). Elle est développée par Kaeli (Dinia Susana Campos Vargas), au Costa Rica ; vous pouvez nous écrire à <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20fr">soporte+wibblo@kaeliapps.com</a>. Cette politique explique quelles informations l'app utilise, à quoi elles servent et comment elles sont protégées.</p>
+<p><strong>En bref :</strong></p>
+<ul>
+  <li>Ce que vous créez avec Wibblo (fiches, mots, images) reste sur votre téléphone. Kaeli ne le reçoit pas.</li>
+  <li>Vous n'avez pas besoin de compte. Il n'y a ni publicité ni suivi entre apps.</li>
+  <li>Wibblo vous demande une seule fois si vous voulez partager des <strong>statistiques d'utilisation anonymes</strong>. Seulement si vous répondez « Oui », l'app envoie quelles parties sont utilisées, <strong>jamais ce que vous écrivez dans vos fiches</strong>. Vous pouvez changer d'avis à tout moment dans les Paramètres.</li>
+</ul>
+<p>Cette politique concerne l'app. Ce site web (wibblo.kaeliapps.com) compte seulement les visites de façon anonyme avec Cloudflare Web Analytics, sans cookies et sans données personnelles.</p>
+<h2>1. Ce qui est enregistré sur votre téléphone</h2>
+<p>Tout ce que vous créez avec Wibblo est enregistré uniquement sur votre téléphone ou votre tablette :</p>
+<ul>
+  <li>Le contenu que vous écrivez (mots, questions, réponses, titres, etc.).</li>
+  <li>Les fiches enregistrées dans « Mes fiches ».</li>
+  <li>Vos préférences (langue, thème, couleur, votre réponse sur les statistiques) et le compteur de fiches gratuites.</li>
+  <li>Les images que vous choisissez ou prenez pour vos fiches.</li>
+</ul>
+<p>Kaeli n'a pas accès à ces informations. Elles ne sont synchronisées avec aucun cloud et sont supprimées si vous désinstallez l'app ou effacez ses données dans les réglages du téléphone.</p>
+<p><strong>Informations d'enfants dans les fiches.</strong> Si vous écrivez dans vos fiches des prénoms ou d'autres informations d'enfants (par exemple, pour un bingo en famille), elles restent uniquement sur votre téléphone. Kaeli ne les reçoit jamais et elles ne font pas partie des statistiques d'utilisation.</p>
+<h2>2. Statistiques d'utilisation anonymes (seulement avec votre accord)</h2>
+<p>La première fois que vous arrivez à l'accueil, Wibblo vous demande si vous voulez partager des statistiques d'utilisation anonymes. Les deux réponses, « Oui » et « Non », ont le même poids, et Wibblo fonctionne de la même façon avec l'une ou l'autre, y compris Wibblo Pro. Vous pouvez changer votre réponse à tout moment dans <strong>Paramètres → Statistiques d'utilisation</strong>.</p>
+<p><strong>Si vous répondez « Non » ou ne répondez pas,</strong> l'app n'envoie rien et ne se connecte pas pour cela.</p>
+<p><strong>Si vous répondez « Oui »,</strong> l'app envoie à notre fournisseur de statistiques, PostHog, des informations comme celles-ci :</p>
+<ul>
+  <li>quelle activité a été ouverte et jusqu'à quelle étape on est allé ;</li>
+  <li>si une fiche a été générée, si du contenu prêt à l'emploi a été utilisé et sur quel thème (par exemple, « animaux »), et si le PDF a été ouvert ou partagé ;</li>
+  <li>si une fiche enregistrée a été rouverte ;</li>
+  <li>si la limite de fiches gratuites a été atteinte, si l'écran Wibblo Pro a été vu et si un abonnement a été acheté ou restauré (seulement la formule, mensuelle ou annuelle ; jamais de données de paiement).</li>
+</ul>
+<p><strong>Le contenu des fiches n'est jamais envoyé :</strong> ni mots, ni titres, ni questions, ni prénoms, ni images. Chaque envoi a une liste fermée de données autorisées, et l'app écarte tout envoi qui ne la respecte pas.</p>
+<p><strong>Données techniques ajoutées automatiquement.</strong> Le kit de PostHog (SDK) ajoute à chaque envoi : le modèle général de l'appareil (par exemple, « iPhone »), le système et sa version, la taille de l'écran, la langue, le fuseau horaire, la version de Wibblo, s'il est connecté en Wi-Fi et s'il s'agit d'un émulateur. Il enregistre aussi sur votre téléphone un <strong>identifiant aléatoire</strong> pour compter les envois d'un même téléphone. Cet identifiant ne dit pas qui vous êtes, n'est lié à aucun compte et change si vous désactivez puis réactivez les statistiques.</p>
+<p><strong>Ce qui n'est pas fait :</strong> PostHog reçoit l'adresse IP lors de la connexion, comme n'importe quel serveur, mais ne la conserve pas et ne l'utilise pas pour vous localiser. Aucun profil avec votre nom ou votre e-mail n'est créé, l'écran n'est pas enregistré et les données ne sont pas croisées avec d'autres apps ni utilisées pour la publicité.</p>
+<p><strong>Connexions.</strong> Avec « Oui », l'app :</p>
+<ul>
+  <li>lit un fichier sur notre site web, hébergé sur GitHub Pages (<code>wibblo.kaeliapps.com/config.json</code>), pour savoir si la mesure est activée. Cela nous permet de la désactiver pour tout le monde sans publier de nouvelle version. Lors de cette lecture, GitHub, comme n'importe quel serveur web, reçoit l'adresse IP du téléphone (<a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Déclaration de confidentialité de GitHub</a>) ;</li>
+  <li>au démarrage, demande sa configuration à PostHog, puis envoie les informations.</li>
+</ul>
+<p><strong>Où et combien de temps.</strong> Les statistiques sont conservées sur des serveurs de PostHog dans l'Union européenne (Francfort, Allemagne) et sont supprimées après environ 12 mois.</p>
+<p><strong>Base légale.</strong> Votre consentement. Vous pouvez le retirer à tout moment dans les Paramètres, sans que rien d'autre ne change dans l'app.</p>
+<h2>3. Autorisations de l'app</h2>
+<ul>
+  <li><strong>Appareil photo :</strong> seulement si vous décidez de prendre une photo pour une fiche (par exemple, dans le bingo d'images). La photo reste sur votre téléphone.</li>
+  <li><strong>Photos / galerie :</strong> le sélecteur de photos du système est utilisé seulement quand vous choisissez une image. L'app reçoit uniquement l'image que vous sélectionnez.</li>
+  <li><strong>Internet :</strong> pour les achats de Wibblo Pro et, seulement si vous avez répondu « Oui », pour les statistiques d'utilisation. L'app n'envoie jamais vos fiches ni ce que vous écrivez.</li>
+</ul>
+<h2>4. Achats et abonnement Pro</h2>
+<p>Les abonnements sont traités par <strong>Google Play</strong> (Android) ou l'<strong>App Store</strong> d'Apple (iPhone). Kaeli ne reçoit ni ne conserve vos données de paiement (carte, adresse de facturation, etc.). Le store indique seulement à l'app si vous avez un abonnement actif.</p>
+<p>Sur Android, la bibliothèque de paiement de Google Play envoie aussi à Google des données techniques sur son propre fonctionnement. Ces données et celles de votre achat sont traitées par chaque store selon sa politique : <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener">Politique de confidentialité d'Apple</a>.</p>
+<h2>5. Partager et imprimer</h2>
+<p>Quand vous exportez une fiche en PDF et la partagez ou l'imprimez, vous le faites avec les outils de votre téléphone et vers la destination que vous choisissez (e-mail, messagerie, imprimante, etc.). Wibblo n'envoie ces fichiers nulle part ailleurs.</p>
+<p>Le pied des fiches peut comporter un code QR qui mène à <code>wibblo.kaeliapps.com/descargar</code>, une page qui envoie chaque téléphone vers son store (Google Play ou App Store). Le code ne contient aucune information personnelle.</p>
+<h2>6. Mineurs</h2>
+<p>Wibblo est conçue pour les adultes qui créent des activités, par exemple pour jouer ou réviser en famille. Elle ne s'adresse pas aux mineurs. La personne qui joue avec les fiches imprimées peut être un enfant, mais elle n'utilise pas l'app. Voir aussi « Informations d'enfants dans les fiches », au point 1.</p>
+<h2>7. Sécurité</h2>
+<p>Vos fiches ne quittent pas votre téléphone ; leur protection dépend donc aussi de la sécurité du téléphone (verrouillage de l'écran, mises à jour). Nous vous conseillons d'utiliser « Partager » pour garder des copies des fiches importantes. Les statistiques d'utilisation, si vous les acceptez, voyagent chiffrées (HTTPS).</p>
+<h2>8. Vos droits</h2>
+<ul>
+  <li>Vous pouvez voir, modifier ou supprimer vos fiches et vos réglages à tout moment dans l'app, ou tout supprimer en désinstallant Wibblo.</li>
+  <li>Vous pouvez accepter ou refuser les statistiques d'utilisation, et changer votre réponse dans <strong>Paramètres → Statistiques d'utilisation</strong>.</li>
+  <li>Les statistiques ne portent ni votre nom ni votre e-mail ; nous ne pouvons donc généralement pas savoir lesquelles sont les vôtres. Si vous voulez exercer vos droits d'accès, de rectification, d'effacement ou d'opposition à leur sujet, ou si vous avez une question, écrivez-nous à <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20fr">soporte+wibblo@kaeliapps.com</a> et nous vous aiderons.</li>
+  <li>Si vous vivez dans l'Union européenne, au Brésil ou dans un autre pays doté d'une autorité de protection des données, vous pouvez déposer une réclamation auprès d'elle. Au Costa Rica, l'autorité est l'Agencia de Protección de Datos de los Habitantes (PRODHAB).</li>
+</ul>
+<h2>9. Modifications de cette politique</h2>
+<p>Si l'app change sa façon de traiter les informations, nous mettrons à jour cette page et la date de « Dernière mise à jour » avant que le changement ne prenne effet.</p>
+<h2>10. Contact</h2>
+<p>Si vous avez des questions sur cette politique, écrivez-nous à <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20fr">soporte+wibblo@kaeliapps.com</a>.</p>
+</section>
 
-<h2>5. Children's data</h2>
-<p>Wibblo is intended to be used by adults. It is not directed at children and does not collect information from anyone, including children.</p>
+<hr>
 
-<h2>6. Security</h2>
-<p>Because your data never leaves your device, its protection also depends on your device's security (screen lock, system updates). We recommend using "Share" to keep copies of important worksheets.</p>
-
-<h2>7. Your rights</h2>
-<p>You can view, edit or delete your information at any time from within the app, or remove it completely by uninstalling Wibblo. Since we don't store data on servers, Kaeli holds no information about you to provide, correct or delete.</p>
-
-<h2>8. Changes to this policy</h2>
-<p>If the app changes how it handles information (for example, if cloud backup is added in the future), we will update this page and the "Last updated" date before the change takes effect.</p>
-
-<h2>9. Contact</h2>
-<p>If you have questions about this policy, email us at <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20en">soporte+wibblo@kaeliapps.com</a>.</p>
+<!-- ===================== PORTUGUÊS ===================== -->
+<section id="pt" lang="pt">
+<h1>Política de privacidade do Wibblo</h1>
+<p class="muted">Última atualização: 30 de novembro de 2026</p>
+<p>O Wibblo é um aplicativo para criar fichas e atividades para imprimir (bingo, caça-palavras, palavras cruzadas, exercícios de matemática e mais). Ele é desenvolvido pela Kaeli (Dinia Susana Campos Vargas), na Costa Rica; você pode nos escrever em <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20pt">soporte+wibblo@kaeliapps.com</a>. Esta política explica quais informações o app usa, para quê e como elas são protegidas.</p>
+<p><strong>Em resumo:</strong></p>
+<ul>
+  <li>O que você cria com o Wibblo (fichas, palavras, imagens) fica no seu telefone. A Kaeli não recebe nada disso.</li>
+  <li>Você não precisa de conta. Não há anúncios nem rastreamento entre apps.</li>
+  <li>O Wibblo pergunta uma vez se você quer compartilhar <strong>estatísticas de uso anônimas</strong>. Só se você disser «Sim», o app envia quais partes são usadas, <strong>nunca o que você escreve nas fichas</strong>. Você pode mudar isso quando quiser nas Configurações.</li>
+</ul>
+<p>Esta política trata do app. Este site (wibblo.kaeliapps.com) só conta as visitas de forma anônima com o Cloudflare Web Analytics, sem cookies e sem dados pessoais.</p>
+<h2>1. O que fica salvo no seu telefone</h2>
+<p>Tudo o que você cria com o Wibblo fica salvo apenas no seu telefone ou tablet:</p>
+<ul>
+  <li>O conteúdo que você escreve (palavras, perguntas, respostas, títulos etc.).</li>
+  <li>As fichas salvas em «Minhas fichas».</li>
+  <li>Suas preferências (idioma, tema, cor, sua resposta sobre as estatísticas) e o contador de fichas grátis.</li>
+  <li>As imagens que você escolhe ou tira para as suas fichas.</li>
+</ul>
+<p>A Kaeli não tem acesso a essas informações. Elas não são sincronizadas com nenhuma nuvem e são apagadas se você desinstalar o app ou apagar os dados dele nas configurações do telefone.</p>
+<p><strong>Dados de crianças nas fichas.</strong> Se você escrever nas fichas nomes ou outros dados de crianças (por exemplo, para um bingo em família), esses dados ficam só no seu telefone. A Kaeli nunca os recebe, e eles não fazem parte das estatísticas de uso.</p>
+<h2>2. Estatísticas de uso anônimas (só com a sua permissão)</h2>
+<p>Na primeira vez que você chega ao início, o Wibblo pergunta se você quer compartilhar estatísticas de uso anônimas. As duas respostas, «Sim» e «Não», têm o mesmo peso, e o Wibblo funciona igual com qualquer uma delas, inclusive o Wibblo Pro. Você pode mudar sua resposta quando quiser em <strong>Configurações → Estatísticas de uso</strong>.</p>
+<p><strong>Se você disser «Não» ou não responder,</strong> o app não envia nada nem se conecta para isso.</p>
+<p><strong>Se você disser «Sim»,</strong> o app envia ao nosso provedor de estatísticas, a PostHog, avisos como estes:</p>
+<ul>
+  <li>qual atividade foi aberta e até qual passo se chegou;</li>
+  <li>se uma ficha foi gerada, se foi usado conteúdo pronto e de qual tema (por exemplo, «animais»), e se o PDF foi aberto ou compartilhado;</li>
+  <li>se uma ficha salva foi aberta de novo;</li>
+  <li>se o limite de fichas grátis foi atingido, se a tela do Wibblo Pro foi vista e se uma assinatura foi comprada ou restaurada (só o plano, mensal ou anual; nunca dados de pagamento).</li>
+</ul>
+<p><strong>O conteúdo das fichas nunca é enviado:</strong> nem palavras, nem títulos, nem perguntas, nem nomes, nem imagens. Cada aviso tem uma lista fechada de dados permitidos, e o app descarta qualquer aviso que não a cumpra.</p>
+<p><strong>Dados técnicos adicionados automaticamente.</strong> O kit da PostHog (SDK) acrescenta a cada aviso: o modelo geral do aparelho (por exemplo, «iPhone»), o sistema e a versão dele, o tamanho da tela, o idioma, o fuso horário, a versão do Wibblo, se está conectado por Wi-Fi e se é um emulador. Ele também guarda no seu telefone um <strong>identificador aleatório</strong> para contar os avisos de um mesmo telefone. Esse identificador não diz quem você é, não está ligado a nenhuma conta e muda se você desligar as estatísticas e ligá-las de novo.</p>
+<p><strong>O que não é feito:</strong> a PostHog recebe o endereço IP ao se conectar, como qualquer servidor, mas não o guarda nem o usa para localizar você. Não são criados perfis com seu nome ou e-mail, a tela não é gravada e os dados não são cruzados com outros apps nem usados para publicidade.</p>
+<p><strong>Conexões.</strong> Com «Sim», o app:</p>
+<ul>
+  <li>lê um arquivo do nosso site, hospedado no GitHub Pages (<code>wibblo.kaeliapps.com/config.json</code>), para saber se a medição está ligada. Assim podemos desligá-la para todos sem publicar uma nova versão. Ao ler esse arquivo, o GitHub, como qualquer servidor web, recebe o endereço IP do telefone (<a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Declaração de privacidade do GitHub</a>);</li>
+  <li>ao iniciar, pede à PostHog a configuração dela e depois envia os avisos.</li>
+</ul>
+<p><strong>Onde e por quanto tempo.</strong> As estatísticas ficam em servidores da PostHog na União Europeia (Frankfurt, Alemanha) e são apagadas depois de cerca de 12 meses.</p>
+<p><strong>Base legal.</strong> O seu consentimento. Você pode retirá-lo a qualquer momento nas Configurações, sem que mais nada mude no app.</p>
+<h2>3. Permissões do app</h2>
+<ul>
+  <li><strong>Câmera:</strong> só se você decidir tirar uma foto para uma ficha (por exemplo, no bingo de imagens). A foto fica no seu telefone.</li>
+  <li><strong>Fotos / galeria:</strong> o seletor de fotos do sistema é usado só quando você escolhe uma imagem. O app recebe apenas a imagem que você seleciona.</li>
+  <li><strong>Internet:</strong> para as compras do Wibblo Pro e, só se você disse «Sim», para as estatísticas de uso. O app nunca envia suas fichas nem o que você escreve.</li>
+</ul>
+<h2>4. Compras e assinatura Pro</h2>
+<p>As assinaturas são processadas pelo <strong>Google Play</strong> (Android) ou pela <strong>App Store</strong> da Apple (iPhone). A Kaeli não recebe nem guarda seus dados de pagamento (cartão, endereço de cobrança etc.). A loja só informa ao app se você tem uma assinatura ativa.</p>
+<p>No Android, a biblioteca de pagamentos do Google Play também envia ao Google dados técnicos sobre o próprio funcionamento. Esses dados e os da sua compra são tratados por cada loja de acordo com a política dela: <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener">Política de Privacidade do Google</a> e <a href="https://www.apple.com/br/legal/privacy/" target="_blank" rel="noopener">Política de Privacidade da Apple</a>.</p>
+<h2>5. Compartilhar e imprimir</h2>
+<p>Quando você exporta uma ficha em PDF e a compartilha ou imprime, faz isso com as ferramentas do seu telefone e para o destino que você escolhe (e-mail, mensagens, impressora etc.). O Wibblo não envia esses arquivos para nenhum outro lugar.</p>
+<p>No rodapé das fichas pode haver um código QR que leva a <code>wibblo.kaeliapps.com/descargar</code>, uma página que manda cada telefone para a sua loja (Google Play ou App Store). O código não contém nenhuma informação pessoal.</p>
+<h2>6. Menores de idade</h2>
+<p>O Wibblo foi pensado para pessoas adultas que criam atividades, por exemplo para brincar ou revisar em família. Ele não é dirigido a menores de idade. Quem brinca com as fichas impressas pode ser uma criança, mas ela não usa o app. Veja também «Dados de crianças nas fichas», no item 1.</p>
+<h2>7. Segurança</h2>
+<p>Suas fichas não saem do seu telefone, então a proteção delas também depende da segurança do telefone (bloqueio de tela, atualizações). Recomendamos usar «Compartilhar» para guardar cópias das fichas importantes. As estatísticas de uso, se você aceitá-las, viajam criptografadas (HTTPS).</p>
+<h2>8. Seus direitos</h2>
+<ul>
+  <li>Você pode ver, mudar ou apagar suas fichas e configurações quando quiser no app, ou apagar tudo desinstalando o Wibblo.</li>
+  <li>Você pode aceitar ou recusar as estatísticas de uso, e mudar sua resposta em <strong>Configurações → Estatísticas de uso</strong>.</li>
+  <li>As estatísticas não levam seu nome nem seu e-mail, então normalmente não conseguimos saber quais são suas. Se você quiser exercer seus direitos de acesso, correção, eliminação ou oposição sobre elas, ou tiver qualquer dúvida, escreva para <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20pt">soporte+wibblo@kaeliapps.com</a> e ajudaremos você.</li>
+  <li>Se você mora na União Europeia, no Brasil (onde a autoridade é a ANPD) ou em outro país com uma autoridade de proteção de dados, pode apresentar uma reclamação a ela. Na Costa Rica, a autoridade é a Agencia de Protección de Datos de los Habitantes (PRODHAB).</li>
+</ul>
+<h2>9. Mudanças nesta política</h2>
+<p>Se o app mudar a forma de tratar as informações, atualizaremos esta página e a data de «Última atualização» antes que a mudança entre em vigor.</p>
+<h2>10. Contato</h2>
+<p>Se você tiver perguntas sobre esta política, escreva para <a href="mailto:soporte+wibblo@kaeliapps.com?subject=%5BWibblo%5D%20&amp;body=%0A%0A%0A%E2%80%94%0AWibblo%20web%20%C2%B7%20pt">soporte+wibblo@kaeliapps.com</a>.</p>
 </section>
 
 </main>
+<footer class="foot">
+  <nav>
+    <a href="../">Wibblo</a>
+    <a class="kaeli-link" href="https://kaeliapps.com/"><span>Una app de</span><img src="https://kaeliapps.com/kaeli_logo_horizontal.png" alt="Kaeli" height="26" onerror="this.replaceWith(document.createTextNode('Kaeli'))"></a>
+  </nav>
+  <p>© Kaeli · Wibblo</p>
+</footer>
+<script>
+  // Sin #idioma en la dirección, salta a la sección del idioma del teléfono o del navegador (si no es español).
+  (function () {
+    if (location.hash) return;
+    var l = (navigator.language || '').slice(0, 2).toLowerCase();
+    if (l === 'en' || l === 'fr' || l === 'pt') {
+      var s = document.getElementById(l);
+      if (s) s.scrollIntoView();
+    }
+  })();
+</script>
 <!-- Cloudflare Web Analytics: cuenta visitas sin cookies ni datos personales --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "67a3142fce89416aa6cee8fe54237c55"}'></script>
 </body>
 </html>
