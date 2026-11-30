@@ -67,3 +67,17 @@ y no poner precios, porque cambian por país y por tienda.
 
 El patrón (DNS, repos, cómo agregar otra app) está documentado en el README de
 `kaelistudios.github.io`.
+
+## `/christmas/` (campaña de Navidad 2026, rama `christmas`, sin publicar)
+
+Página en inglés para los pines de Pinterest: título, 4 fichas reales de la temporada (`christmas/img/`, sacadas de
+los PDF de ejemplo de la app), una línea sobre Wibblo y los dos botones de tienda. Se escribe a mano (no la arma
+`fuente/build.py`) y no está en el `sitemap.xml`.
+
+- **App Store:** la página de producto personalizada «Christmas» (aprobada el 30 nov 2026):
+  `https://apps.apple.com/app/id6819557562?ppid=7a2e2eeb-b025-4c3a-8c45-366dd54d66b9`.
+- **Google Play:** la ficha normal de la app. La ficha navideña de Google (`christmas`) se muestra por país, no por
+  enlace.
+- Se mezcla a `main` solo cuando la 1.0.2 esté aprobada en las dos tiendas. Después del 6 de enero, quitarla o
+  dejarla sin enlaces de temporada.
+- Ningún texto dice «free» ni precios.
