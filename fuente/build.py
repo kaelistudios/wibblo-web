@@ -49,6 +49,10 @@ GALLERY = ['bingo', 'pairs', 'wordsearch', 'crossword', 'secretcode', 'math',
            'domino', 'matching', 'flashcards', 'answerpath', 'colorsolve', 'sudoku']
 
 
+# Verificación del dominio en Pinterest (perfil de Kaeli): solo en la raíz (index.html), que es donde la busca.
+PINTEREST_VERIFY = '<meta name="p:domain_verify" content="e3972ace3bbca417fce1c403c3f4c29e"/>\n'
+
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -149,7 +153,7 @@ def page(lang, t):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(t['meta']['title'])}</title>
+{PINTEREST_VERIFY if lang == 'es' else ''}<title>{e(t['meta']['title'])}</title>
 <meta name="description" content="{e(t['meta']['description'])}">
 <link rel="canonical" href="{url}">
 {alternates}
