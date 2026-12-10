@@ -16,12 +16,12 @@ Sitio de Wibblo, publicado con GitHub Pages desde este repo (rama `main`).
 - `/privacidad/`: política de privacidad de Wibblo (la que se declara en
   Google Play Console y la que abre la app desde Ajustes).
 
-**Google Play todavía no:** mientras Google no apruebe Wibblo en producción,
-`ajustes.js` tiene `ANDROID_DISPONIBLE = false`. Así, la página principal
-muestra «Próximamente en Google Play» (sin la insignia ni el enlace de Google)
-y `/descargar/` en Android muestra ese mensaje con el enlace a la página
-principal. El día que aprueben: cambiar a `true`, commit y push (no hace falta
-volver a armar nada).
+**Interruptor de Google Play:** Wibblo está en Google Play (producción) y en el App
+Store, así que `ajustes.js` tiene `ANDROID_DISPONIBLE = true`: la página principal
+muestra las dos insignias y `/descargar/` en Android manda a Google Play. Con
+`false` (solo si la ficha de Google dejara de ser pública), se vería «Próximamente en
+Google Play» sin la insignia de Google, y `/descargar/` en Android mostraría ese
+mensaje con el enlace a la página principal.
 
 La imagen al compartir es `og-wibblo.png` (1200×630).
 
